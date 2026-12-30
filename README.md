@@ -6,6 +6,28 @@ Trabalho com infraestrutura em nuvem, automação e entrega contínua. Uso este 
 
 [LinkedIn](https://www.linkedin.com/in/nascimento-csv/) · [E-mail](mailto:nascimento.csv@gmail.com) · [Credenciais no Credly](https://www.credly.com/users/nascimentocsv)
 
+## Projetos em destaque
+
+### [Arquitetura em três camadas na AWS](https://github.com/id-kyo/terraform/tree/master/intermediary-project/infra-3tier)
+
+Como separar a entrada HTTP dos servidores de aplicação e do banco de dados? O laboratório mostra o caminho da requisição pelo balanceador e as regras que limitam o acesso ao MySQL. Inclui um diagrama, duas zonas de disponibilidade e exemplos de Auto Scaling.
+
+### [Estimativa de custos com Terraform](https://github.com/id-kyo/terraform/tree/master/complex-project/aws-pricing-modules)
+
+Quanto muda a estimativa mensal ao alterar a quantidade de instâncias? Dois exercícios mostram como comparar preços de EC2 e EBS usando os filtros do catálogo da AWS.
+
+### [Escalonamento horizontal no Kubernetes](https://github.com/id-kyo/kubernetes/tree/master/projects/hpa)
+
+Dois manifestos para o mesmo Deployment permitem comparar decisões de escala por CPU e por CPU mais memória. O [chart Helm](https://github.com/id-kyo/kubernetes/tree/master/projects/helm/hpa-deployment) permite explorar a configuração localmente, sem cluster.
+
+## Laboratórios
+
+| Repositório | Por onde começar |
+| --- | --- |
+| [Docker](https://github.com/id-kyo/docker) | Criar uma imagem, conectar serviços com Compose e consultar métricas no Grafana. |
+| [Kubernetes](https://github.com/id-kyo/kubernetes) | Conectar um Service ao Nginx, verificar probes e configurar autoscaling. |
+| [Terraform](https://github.com/id-kyo/terraform/blob/master/INDEX.md) | Escolher entre 14 exercícios de rede, computação, identidade, banco de dados e custos. |
+
 ## Ferramentas
 
 | Área | Tecnologias |
