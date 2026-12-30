@@ -16,17 +16,17 @@ Como separar a entrada HTTP dos servidores de aplicação e do banco de dados? O
 
 Quanto muda a estimativa mensal ao alterar a quantidade de instâncias? Dois exercícios mostram como comparar preços de EC2 e EBS usando os filtros do catálogo da AWS.
 
-### [Escalonamento horizontal no Kubernetes](https://github.com/id-kyo/kubernetes/tree/master/projects/hpa)
+### [Entrega gradual com Traefik e Gateway API](https://github.com/id-kyo/kubernetes/tree/master/projects/traefik)
 
-Dois manifestos para o mesmo Deployment permitem comparar decisões de escala por CPU e por CPU mais memória. O [chart Helm](https://github.com/id-kyo/kubernetes/tree/master/projects/helm/hpa-deployment) permite explorar a configuração localmente, sem cluster.
+Como testar uma versão candidata no Kubernetes antes de liberar todo o tráfego? Com Traefik e Kustomize, o laboratório envia 10% das requisições para a candidata, permite escolhê-la por cabeçalho e mostra como voltar à versão estável alterando apenas a rota.
 
 ## Laboratórios
 
 | Repositório | Por onde começar |
 | --- | --- |
 | [Docker](https://github.com/id-kyo/docker) | Criar uma imagem, conectar serviços com Compose e consultar métricas no Grafana. |
-| [Kubernetes](https://github.com/id-kyo/kubernetes) | Conectar um Service ao Nginx, verificar probes e configurar autoscaling. |
-| [Terraform](https://github.com/id-kyo/terraform/blob/master/INDEX.md) | Escolher entre 14 exercícios de rede, computação, identidade, banco de dados e custos. |
+| [Kubernetes](https://github.com/id-kyo/kubernetes) | Identificar o Pod que respondeu com Whoami, comparar [políticas de escala](https://github.com/id-kyo/kubernetes/tree/master/projects/hpa) e testar o [Ingress com Helm](https://github.com/id-kyo/kubernetes/tree/master/projects/helm/hpa-deployment). |
+| [Terraform](https://github.com/id-kyo/terraform/blob/master/INDEX.md) | Explorar 16 exercícios de AWS, incluindo [módulos aninhados para SNS, SQS e ECR](https://github.com/id-kyo/terraform/tree/master/nested-modules) com testes locais. |
 
 ## Ferramentas
 
