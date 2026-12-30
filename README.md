@@ -6,20 +6,6 @@ Trabalho com infraestrutura em nuvem, automação e entrega contínua. Uso este 
 
 [LinkedIn](https://www.linkedin.com/in/nascimento-csv/) · [E-mail](mailto:nascimento.csv@gmail.com) · [Credenciais no Credly](https://www.credly.com/users/nascimentocsv)
 
-## Projetos em destaque
-
-### [Arquitetura em três camadas na AWS](https://github.com/id-kyo/terraform/tree/master/intermediary-project/infra-3tier)
-
-Como separar a entrada HTTP dos servidores de aplicação e do banco de dados? O laboratório mostra o caminho da requisição pelo balanceador e as regras que limitam o acesso ao MySQL. Inclui um diagrama, duas zonas de disponibilidade e exemplos de Auto Scaling.
-
-### [Estimativa de custos com Terraform](https://github.com/id-kyo/terraform/tree/master/complex-project/aws-pricing-modules)
-
-Quanto muda a estimativa mensal ao alterar a quantidade de instâncias? Dois exercícios mostram como comparar preços de EC2 e EBS usando os filtros do catálogo da AWS.
-
-### [Entrega gradual com Traefik e Gateway API](https://github.com/id-kyo/kubernetes/tree/master/projects/traefik)
-
-Como testar uma versão candidata no Kubernetes antes de liberar todo o tráfego? Com Traefik e Kustomize, o laboratório envia 10% das requisições para a candidata, permite escolhê-la por cabeçalho e mostra como voltar à versão estável alterando apenas a rota.
-
 ## Laboratórios
 
 | Repositório | Por onde começar |
